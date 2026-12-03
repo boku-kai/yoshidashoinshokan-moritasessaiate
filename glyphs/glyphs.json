@@ -1,0 +1,189 @@
+{
+ "_note": "字の切り抜き。字 (char) は、本文を頁の字の並びに順に当てたもので、字の枠 (region) は自動で割り出したもの。一字ずつは確かめていないので、どの字も候補 (check: \"候補\")。region は元の頁の原寸の画素 [x, y, w, h]、iiif はその範囲の元の大きさの画像の URL、page は元の頁を見るページ",
+ "license": "CC0 1.0",
+ "books": [
+  {
+   "book": "森田節齋あて書翰 (1918 年の複製)",
+   "year": "1918",
+   "source": "https://dl.ndl.go.jp/pid/958427",
+   "holder": "国立国会図書館",
+   "count": 10,
+   "scripts": {
+    "行書": 6,
+    "草書": 4
+   }
+  }
+ ],
+ "glyphs": [
+  {
+   "file": "glyphs/0001.jpg",
+   "char": "此",
+   "check": "候補",
+   "script": "行書",
+   "book": "https://dl.ndl.go.jp/pid/958427",
+   "page": "https://dl.ndl.go.jp/pid/958427/1/8",
+   "region": [
+    3372,
+    1556,
+    123,
+    129
+   ],
+   "rotate": 0,
+   "order": 0,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/958427/R0000008/3372,1556,123,129/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0002.jpg",
+   "char": "仁",
+   "check": "候補",
+   "script": "行書",
+   "book": "https://dl.ndl.go.jp/pid/958427",
+   "page": "https://dl.ndl.go.jp/pid/958427/1/8",
+   "region": [
+    3372,
+    1677,
+    123,
+    93
+   ],
+   "rotate": 0,
+   "order": 1,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/958427/R0000008/3372,1677,123,93/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0003.jpg",
+   "char": "令",
+   "check": "候補",
+   "script": "草書",
+   "book": "https://dl.ndl.go.jp/pid/958427",
+   "page": "https://dl.ndl.go.jp/pid/958427/1/8",
+   "region": [
+    1867,
+    1582,
+    125,
+    110
+   ],
+   "rotate": 0,
+   "order": 2,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/958427/R0000008/1867,1582,125,110/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0004.jpg",
+   "char": "息",
+   "check": "候補",
+   "script": "草書",
+   "book": "https://dl.ndl.go.jp/pid/958427",
+   "page": "https://dl.ndl.go.jp/pid/958427/1/8",
+   "region": [
+    1892,
+    1685,
+    91,
+    108
+   ],
+   "rotate": 0,
+   "order": 3,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/958427/R0000008/1892,1685,91,108/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0005.jpg",
+   "char": "誕",
+   "check": "候補",
+   "script": "草書",
+   "book": "https://dl.ndl.go.jp/pid/958427",
+   "page": "https://dl.ndl.go.jp/pid/958427/1/8",
+   "region": [
+    1884,
+    1789,
+    127,
+    117
+   ],
+   "rotate": 0,
+   "order": 4,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/958427/R0000008/1884,1789,127,117/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0006.jpg",
+   "char": "史",
+   "check": "候補",
+   "script": "草書",
+   "book": "https://dl.ndl.go.jp/pid/958427",
+   "page": "https://dl.ndl.go.jp/pid/958427/1/8",
+   "region": [
+    1884,
+    1985,
+    108,
+    108
+   ],
+   "rotate": 0,
+   "order": 5,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/958427/R0000008/1884,1985,108,108/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0007.jpg",
+   "char": "安",
+   "check": "候補",
+   "script": "行書",
+   "book": "https://dl.ndl.go.jp/pid/958427",
+   "page": "https://dl.ndl.go.jp/pid/958427/1/8",
+   "region": [
+    1535,
+    1582,
+    137,
+    131
+   ],
+   "rotate": 0,
+   "order": 6,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/958427/R0000008/1535,1582,137,131/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0008.jpg",
+   "char": "元",
+   "check": "候補",
+   "script": "行書",
+   "book": "https://dl.ndl.go.jp/pid/958427",
+   "page": "https://dl.ndl.go.jp/pid/958427/1/8",
+   "region": [
+    1564,
+    1706,
+    102,
+    83
+   ],
+   "rotate": 0,
+   "order": 7,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/958427/R0000008/1564,1706,102,83/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0009.jpg",
+   "char": "節",
+   "check": "候補",
+   "script": "行書",
+   "book": "https://dl.ndl.go.jp/pid/958427",
+   "page": "https://dl.ndl.go.jp/pid/958427/1/8",
+   "region": [
+    745,
+    1723,
+    127,
+    197
+   ],
+   "rotate": 0,
+   "order": 8,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/958427/R0000008/745,1723,127,197/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0010.jpg",
+   "char": "柳",
+   "check": "候補",
+   "script": "行書",
+   "book": "https://dl.ndl.go.jp/pid/958427",
+   "page": "https://dl.ndl.go.jp/pid/958427/1/8",
+   "region": [
+    224,
+    1675,
+    121,
+    137
+   ],
+   "rotate": 0,
+   "order": 9,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/958427/R0000008/224,1675,121,137/full/0/default.jpg"
+  }
+ ]
+}

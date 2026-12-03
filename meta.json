@@ -1,0 +1,102 @@
+{
+ "id": "w324",
+ "repo": "yoshidashoinshokan-moritasessaiate",
+ "repository": "https://github.com/boku-kai/yoshidashoinshokan-moritasessaiate",
+ "title": "吉田松陰書翰 森田節齋宛",
+ "writer": "吉田松陰",
+ "script": "行書・草書",
+ "era": "幕末",
+ "country": "日本",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [],
+ "books": [
+  {
+   "dir": "ndl/958427",
+   "title": "吉田松陰先生書翰",
+   "year": 1918,
+   "source": "https://dl.ndl.go.jp/pid/958427",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/958427/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/958427/images/008-1.jpg",
+     "thumb": "ndl/958427/thumbs/008-1.jpg",
+     "frame": 8,
+     "original": "https://dl.ndl.go.jp/api/iiif/958427/R0000008",
+     "width": 4064,
+     "height": 2888,
+     "rect": [
+      2160,
+      1515,
+      1440,
+      860
+     ]
+    },
+    {
+     "file": "ndl/958427/images/008-2.jpg",
+     "thumb": "ndl/958427/thumbs/008-2.jpg",
+     "frame": 8,
+     "original": "https://dl.ndl.go.jp/api/iiif/958427/R0000008",
+     "width": 4064,
+     "height": 2888,
+     "rect": [
+      0,
+      1515,
+      2160,
+      860
+     ]
+    },
+    {
+     "file": "ndl/958427/images/009.jpg",
+     "thumb": "ndl/958427/thumbs/009.jpg",
+     "frame": 9,
+     "original": "https://dl.ndl.go.jp/api/iiif/958427/R0000009",
+     "width": 4064,
+     "height": 2888,
+     "rect": [
+      2880,
+      1525,
+      1184,
+      860
+     ]
+    },
+    {
+     "file": "ndl/958427/images/010.jpg",
+     "thumb": "ndl/958427/thumbs/010.jpg",
+     "frame": 10,
+     "original": "https://dl.ndl.go.jp/api/iiif/958427/R0000010",
+     "width": 4064,
+     "height": 2888,
+     "rect": [
+      1990,
+      1455,
+      1440,
+      850
+     ]
+    }
+   ]
+  }
+ ],
+ "glyphs": {
+  "index": "glyphs/glyphs.json",
+  "count": 10,
+  "books": [
+   {
+    "book": "森田節齋あて書翰 (1918 年の複製)",
+    "year": "1918",
+    "source": "https://dl.ndl.go.jp/pid/958427",
+    "holder": "国立国会図書館",
+    "count": 10,
+    "scripts": {
+     "行書": 6,
+     "草書": 4
+    }
+   }
+  ]
+ }
+}
